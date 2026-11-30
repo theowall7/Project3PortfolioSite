@@ -73,8 +73,9 @@ p {
 
 a {
   color: rgb(255, 237, 159);
-  font-family: "Fira Sans", sans-serif;
+  font-family: "roca", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 200;
+  font-weight: 400;
   font-style: normal;
+  font-size: 20px
 }
