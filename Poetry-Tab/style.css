@@ -1,7 +1,104 @@
-html, body {
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=Yarndings+20+Charted&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Pirata+One&family=Yarndings+20+Charted&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Pirata+One&family=Yarndings+20+Charted&display=swap');
+@import url("https://use.typekit.net/dio2knz.css");
+html,
+body {
   margin: 0;
   padding: 0;
+  background-color: rgb(51, 56, 22);
 }
+
 canvas {
   display: block;
+  padding: 20px;
+  margin: auto;
+}
+
+canvas.home {
+  display: block;
+  padding: 20px;
+  margin: auto;
+  border-radius: 50%;
+}
+
+div.ex-text {
+  display: block;
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 {
+  color: rgb(255, 199, 0);
+  font-family: "roca", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+  font-size: 70px
+}
+
+.front {
+  font-family: "roca", sans-serif;
+  font-weight:700
+  padding-top: 25px;
+  margin: auto;
+  text-align: center;
+  display: block;
+  color: rgb(255, 199, 0);
+  position: relative;
+  top: -54 px
+  left: -5px;
+}
+
+.backdrop {
+  font-family: "roca", sans-serif;
+  font-weight:700
+  padding-top: 80px;
+  margin: auto;
+  text-align: center;
+  display: block;
+  color: rgb(129, 44, 44);
+}
+
+h2 {
+  color: rgb(129, 44, 44);
+  font-family: "roca", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+  font-size: 70px
+}
+
+
+h3 {
+  color: rgb(255, 237, 159);
+  font-family: "roca", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+}
+
+h4 {
+  color:rgb(214, 63, 39);
+  font-family: "Yarndings 20 Charted", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 45px
+}
+
+p {
+  color: rgb(255, 237, 159);
+  font-family: "Fira Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+a {
+  color: rgb(255, 237, 159);
+  font-family: "roca", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px
 }
