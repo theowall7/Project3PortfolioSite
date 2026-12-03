@@ -10,8 +10,9 @@ body {
 }
 
 canvas {
-  display: block;
-  padding: -50px;
+  display: box;
+  padding-left: 200px;
+  padding-top: -50px;
   margin: auto;
 }
 
@@ -29,7 +30,7 @@ div.ex-text {
 }
 
 h1 {
-  color: rgb(255, 199, 0);
+  color: rgb(129, 44, 44);
   font-family: "roca", sans-serif;
   font-weight: 700;
   font-style: normal;

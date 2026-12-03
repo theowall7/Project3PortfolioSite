@@ -1,7 +1,7 @@
 function setup() {
-  createCanvas(800, 500);
+  createCanvas(1000, 500);
 }
 
 function draw() {
-  background(220);
+  background(166, 174, 114);
 }
