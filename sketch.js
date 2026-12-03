@@ -1,5 +1,5 @@
 function setup() {
-  createCanvas(1000, 500);
+  createCanvas(1350, 500);
 }
 
 function draw() {
