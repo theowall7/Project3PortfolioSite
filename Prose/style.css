@@ -29,7 +29,7 @@ div.ex-text {
 }
 
 h1 {
-  color: rgb(255, 199, 0);
+  color: rgb(129, 44, 44);
   font-family: "roca", sans-serif;
   font-weight: 700;
   font-style: normal;
@@ -101,4 +101,15 @@ a {
   font-weight: 400;
   font-style: normal;
   font-size: 30px
+}
+
+hr {
+  display: block;
+  margin-top: -1em;
+  margin-bottom: 3em;
+  margin-left: auto;
+  margin-right: auto;
+  border-style: inset;
+  border-width: 1px;
+  border-color: rgb(255, 199, 0)
 }

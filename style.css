@@ -30,12 +30,13 @@ div.ex-text {
 }
 
 h1 {
-  color: rgb(129, 44, 44);
+  color: rgb(255, 199, 0);
   font-family: "roca", sans-serif;
   font-weight: 700;
   font-style: normal;
   text-align: center;
   font-size: 70px
+  
 }
 
 .front {
@@ -106,11 +107,26 @@ a {
 
 hr {
   display: block;
-  margin-top: -1em;
+  margin-top: -7em;
   margin-bottom: 3em;
   margin-left: auto;
   margin-right: auto;
   border-style: inset;
   border-width: 1px;
   border-color: rgb(255, 199, 0)
+}
+
+#welcome {
+  display: block;
+  width: 1500px;
+  margin: auto;
+  margin-left: -450px
+}
+
+#deer-sign {
+  display: block;
+  width: 200px;
+  margin: auto;
+  margin-left: 930px
+  
 }
