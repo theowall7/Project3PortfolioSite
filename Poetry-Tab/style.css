@@ -122,3 +122,10 @@ hr {
   margin: 10px;
   padding: 10px
 }
+
+#aubade{
+  display:block;
+  width: 600px;
+  height:1000px;
+  margin:auto;
+}
