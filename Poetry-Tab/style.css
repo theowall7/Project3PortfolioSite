@@ -114,3 +114,11 @@ hr {
   border-width: 1px;
   border-color: rgb(255, 199, 0)
 }
+
+#eulogy{
+  display:block
+  width:900px;
+  height: 900px;
+  margin: 10px;
+  padding: 10px
+}
