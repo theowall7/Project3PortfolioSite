@@ -117,8 +117,8 @@ hr {
 
 #eulogy{
   display:block
-  width:900px;
-  height: 900px;
+  width:1000px;
+  height: 1000px;
   margin: 10px;
   padding: 10px
 }
@@ -134,5 +134,5 @@ hr {
   display:block;
   width: 700px;
   height: 900px;
-  margin: 150px;
+  margin: auto;
 }
