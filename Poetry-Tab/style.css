@@ -13,6 +13,7 @@ canvas {
   display: block;
   padding: 20px;
   margin: auto;
+  max-width: 1000px;
 }
 
 canvas.home {
@@ -100,7 +101,7 @@ a {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  font-size: 30px
+  font-size: 30px;
 }
 
 
