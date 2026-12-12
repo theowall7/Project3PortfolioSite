@@ -114,9 +114,10 @@ hr {
   border-color: rgb(255, 199, 0)
 }
 
-#valley{
+#p1{
   display: block;
-  width: 1200px;
-  height: 700px;
+  width: 1250px;
+  height: 1500px;
   margin: auto;
 }
+
