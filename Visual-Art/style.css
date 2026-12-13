@@ -113,3 +113,80 @@ hr {
   border-width: 1px;
   border-color: rgb(255, 199, 0)
 }
+
+#rights{
+  display: block;
+  width: 500px;
+  height: 650px;
+  margin:auto;
+}
+
+#deer{
+  display: block;
+  width: 500px;
+  height: 650px;
+  margin:auto;
+}
+
+#quinton{
+  display: block;
+  width: 600px;
+  height: 600px;
+  margin:auto;
+}
+
+#loves{
+  display: block;
+  width: 600px;
+  height: 800px;
+  margin:auto;
+}
+
+#poem{
+  display: block;
+  width: 600px;
+  height: 800px;
+  margin:auto;
+}
+
+#squirrel{
+  display: block;
+  width: 600px;
+  height: 600px;
+  margin:auto;
+}
+
+#home{
+  display: block;
+  width: 800px;
+  height: 500px;
+  margin:auto;
+}
+
+#circle{
+  display: block;
+  width: 600px;
+  height: 600px;
+  margin:auto;
+}
+
+#legacy{
+  display: block;
+  width: 800px;
+  height: 450px;
+  margin:auto;
+}
+
+#fish{
+  display: block;
+  width: 600px;
+  height: 800px;
+  margin:auto;
+}
+
+
+
+
+
+
+

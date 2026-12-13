@@ -12,6 +12,10 @@ let firstLine = [
   "magazines,",
   "the woods,",
   "nuns,",
+  "churches,",
+  "taxidermy,",
+  "Appalachia,",
+  "concerts,"
 ];
 
 let secondLine = [
@@ -25,6 +29,15 @@ let secondLine = [
   "old movies",
   "myself,",
   "monastaries",
+  "nuns",
+  "marriage",
+  "taxidermy",
+  "dragonflies",
+  "the river",
+  "vegetable gardens",
+  "sculptors",
+  "amber",
+  "bones",
 ];
 
 let thirdLine = [
@@ -39,6 +52,11 @@ let thirdLine = [
   "learning a new language.",
   "orchestras I'm not in.",
   "the fiddle I left four hours northwest.",
+  "writing stories you would have loved to read.",
+  "books I wish I could reccomend you.",
+  "making eye contact with a deer across the street.",
+  "following wildife through someone else's farm.",
+  "your dog's bones, hopefully near yours.",
 ];
 
 function setup() {
