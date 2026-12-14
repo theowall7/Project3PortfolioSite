@@ -152,3 +152,14 @@ hr {
   margin: auto;
 }
 
+#statement{
+  display:block
+  width: 900px;
+  height: 700px;
+  margin: auto;
+}
+
+.custom-cursor {
+  cursor: url('https://wiki-spy.neal.fun/optimized/birefnet-general/32f52f9ea851adbf16611e162922917457b1ccff.webp') 4 4, auto;
+}
+
