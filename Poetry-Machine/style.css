@@ -113,3 +113,46 @@ hr {
   border-width: 1px;
   border-color: rgb(255, 199, 0)
 }
+
+#typewriter{
+  display:block;
+  width: 200px;
+  height: 200px;
+  margin:auto;
+  margin-top: -250px;
+}
+
+#writers{
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin:auto;
+}
+
+#coyote{
+  display: block;
+  width: 350px;
+  height: 350px;
+  margin:auto;
+}
+
+#church{
+  display: block;
+  width: 400px;
+  height: 400px;
+  margin:auto;
+}
+
+#computer{
+  display: block;
+  width: 350px;
+  height: 350px;
+  margin:auto;
+}
+
+#skull{
+  display: block;
+  width: 300px;
+  height: 200px;
+  margin:auto;
+}
