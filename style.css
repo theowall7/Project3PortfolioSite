@@ -144,3 +144,11 @@ hr {
   height: 200px;
   margin: 20px;
 }
+
+#contact{
+  display:block
+  width: 900px;
+  height: 700px;
+  margin: auto;
+}
+
